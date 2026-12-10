@@ -16,7 +16,7 @@ Industrial automation engineer since 2017. I build reliable, pragmatic solutions
 ## 💼 Client web projects
 
 - Fanfare La Potue (2026): https://lapotue.ch
-- Menuiserie Roux (2025): https://menuiserie-roux.ch
+- Menuiserie Roux (2024): https://menuiserie-roux.ch
 - EM-MOTION (2025): https://em-motion.ch
 
 ## 🧩 Open-source projects
