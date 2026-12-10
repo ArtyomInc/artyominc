@@ -4,7 +4,7 @@
 
 Industrial automation engineer since 2017. I build reliable, pragmatic solutions across PLC/robotics and modern web stacks.
 
-🏠 [Website](https://arduc.ch) · 🧪 [Portfolio](https://arduc.ch/projects) · 💼 [LinkedIn](https://linkedin.com/in/artiom-duc)
+[Website ↗](https://arduc.ch) · [Portfolio ↗](https://arduc.ch/projects) · [LinkedIn ↗](https://linkedin.com/in/artiom-duc)
 
 ## ✨ Highlights
 
