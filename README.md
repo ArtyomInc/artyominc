@@ -1,8 +1,8 @@
 # Hello, I'm Artiom Duc 👋
 
-Systems & Software Technician.
+### Industrial Automation Project Manager | PLC Programming (Siemens, Beckhoff, Rockwell)
 
-Industrial automation engineer (since 2017) and developer (since 2023). I build reliable, pragmatic solutions across PLC/robotics and modern web stacks.
+Industrial automation engineer since 2017. I build reliable, pragmatic solutions across PLC/robotics and modern web stacks.
 
 🏠 [Website](https://arduc.ch) · 🧪 [Portfolio](https://arduc.ch/projects) · 💼 [LinkedIn](https://linkedin.com/in/artiom-duc)
 
