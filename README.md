@@ -8,34 +8,34 @@ Industrial automation engineer since 2017. I build reliable, pragmatic solutions
 
 ## ✨ Highlights
 
-- 🤖 Industrial automation: PLC programming, robotics, electromechanical design
-- 🌐 Web apps: Vue 3 / Nuxt 4 / TypeScript / Tailwind CSS
-- ⚙️ Backend: Node.js, Python
-- 🧱 Infrastructure: Docker, Debian, NGINX/Caddy, pm2
+- Industrial automation: PLC programming, robotics, electromechanical design
+- Web apps: Vue 3 / Nuxt 4 / TypeScript / Tailwind CSS
+- Backend: Node.js, Python
+- Infrastructure: Docker, Debian, NGINX/Caddy, pm2
 
 ## 💼 Client web projects
 
-- 🎺 Fanfare La Potue (2026): https://lapotue.ch
-- 🪚 Menuiserie Roux (2025): https://menuiserie-roux.ch
-- 🧘 EM-MOTION (2025): https://em-motion.ch
+- Fanfare La Potue (2026): https://lapotue.ch
+- Menuiserie Roux (2025): https://menuiserie-roux.ch
+- EM-MOTION (2025): https://em-motion.ch
 
 ## 🧩 Open-source projects
 
-### 🪖 Swiss Army Presence Controller
+### Swiss Army Presence Controller
 
-- 💻 Repo: https://github.com/ArtyomInc/pc.army.arduc.ch
-- 🚀 Live: https://pc.army.arduc.ch
+- Repo: https://github.com/ArtyomInc/pc.army.arduc.ch
+- Live: https://pc.army.arduc.ch
 
-### 🪖 Swiss Army Guard Plan
+### Swiss Army Guard Plan
 
-- 💻 Repo: https://github.com/ArtyomInc/gp.army.arduc.ch
-- 🚀 Live: https://gp.army.arduc.ch
+- Repo: https://github.com/ArtyomInc/gp.army.arduc.ch
+- Live: https://gp.army.arduc.ch
 
 ## 🌐 Other published apps
 
-- 🗒️ WorkMemo: https://workmemo.arduc.ch
-- ⌨️ Terminal: https://term.arduc.ch
-- ⏱️ Timer: https://timer.arduc.ch
+- WorkMemo: https://workmemo.arduc.ch
+- Terminal: https://term.arduc.ch
+- Timer: https://timer.arduc.ch
 
 ## 🛠️ Tech stack
 
